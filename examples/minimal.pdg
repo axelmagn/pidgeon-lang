@@ -1,0 +1,10 @@
+// infers to i32
+x :: 10
+
+fact :: fn(n : i32) i32 {
+	if n == 0 { 1 } else { n * fact(n - 1) }
+}
+
+main :: () i32 {
+	fact(x)
+}

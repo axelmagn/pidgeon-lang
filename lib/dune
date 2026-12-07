@@ -1,2 +1,7 @@
 (library
  (name pidgeon_lang))
+
+(menhir
+  (modules parser))
+
+(ocamllex lexer)
