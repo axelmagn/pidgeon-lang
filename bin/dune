@@ -1,0 +1,4 @@
+(executable
+ (public_name pidgeon-lang)
+ (name main)
+ (libraries pidgeon_lang))
